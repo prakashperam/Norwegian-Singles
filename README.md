@@ -1,6 +1,20 @@
-<sub>This is the repository behind [norwegiansingles.run](https://norwegiansingles.run)</sub>
-
 # Norwegian Singles Training Guide
+
+Norwegian Singles Training Guide
+
+## Table of contents
+
+- [Project Background & Motivation](#project-background--motivation)
+- [Open Repository & Disclaimer](#open-repository--disclaimer)
+- [Running Locally](#running-locally)
+- [Editing the guide](#editing-the-guide)
+- [Hosting and release checks](#hosting-and-release-checks)
+- [Search and AI-readable output](#search-and-ai-readable-output)
+- [Acknowledgements](#acknowledgements)
+
+---
+
+<sub>This is the repository behind [norwegiansingles.run](https://norwegiansingles.run)</sub>
 
 This guide introduces the "Norwegian Singles" training approach, adapted from the high-volume Norwegian model often associated with double threshold sessions. This "singles" variant emphasizes frequent, *single* sub-threshold workouts per day, suitable for runners seeking sustainable improvement in aerobic capacity and performance over the long term, particularly those training 5-9 hours per week. The core idea is maximizing repeatable training load while managing fatigue.
 
@@ -88,3 +102,11 @@ The `--rendered` check covers these discovery files as well as book links. After
 A big thanks goes to sirpoc (username `sirpoc84` on letsrun.com) for sharing his ideas, philosophy, and experiences. Major thanks also go to the other resources mentioned; I tried to list them all in the Background section of the [full summary](https://norwegiansingles.run).
 
 The summarized knowledge is presented using [Quarto](https://quarto.org/) for a clean reading experience.
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
